@@ -1,0 +1,31 @@
+//Write getGrade(score) that returns a letter grade based on the score. Valid scores are 0–100.
+// Rules
+// 90 and above → "A"
+// 75–89 → "B"
+// 60–74 → "C"
+// below 60 → "F"
+
+// Examples
+// getGrade(95); // "A"
+// getGrade(78); // "B"
+// getGrade(45); // "F"
+
+const getGrade = (score) =>{
+
+    if (score >= 90) {
+        return "A";
+    } else if (score >= 75) {
+        return "B";
+    } else if (score >= 60) {
+        return "C";
+    } else {
+        return "F";
+    }
+}
+
+
+console.log(getGrade(95));
+console.log(getGrade(78));
+console.log(getGrade(45));  
+
+
