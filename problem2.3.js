@@ -7,19 +7,19 @@
 // countVowels("xyz"); // 0
 // countVowels(""); // 0
 
-const countVowels=(str)=>{
-  const vowels = ['a', 'e', 'i', 'o', 'u'];
+const countVowels=(str)=> {
+  const upperStr = str.toUpperCase();
+  const vowels = 'AEIOU'
   let count = 0;
   
-  for (let i = 0; i < str.length; i++) {                    
-    if (vowels.includes(str[i].toLowerCase())) {
+  for(let i=0; i< upperStr.length;i++){
+    let char= upperStr[i];
+    if (vowels.includes(upperStr[i])) {
       count++;
     }
   }
-  
-  return count;
+   return count;
 }
-console.log(countVowels("Gelephu"))
-console.log(countVowels("BHUTAN"))
-console.log(countVowels("xyz"))
-console.log(countVowels(""))    
+  console.log(countVowels("Jigdrel"));
+  console.log(countVowels("kuenga"));
+  console.log(countVowels("lhamo"));
